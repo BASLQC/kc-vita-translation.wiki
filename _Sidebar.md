@@ -14,8 +14,24 @@ Kancolle Vita Translation
 
 ## Match with KC3
 
-* [[Ships|mst_ship]] `mst_ship.xml` (Done)
-* [[Equipment|mst_slotitem]] `mst_slotitem.xml` (Done)
-* [[Enemy Ship Types|mst_stype]] `mst_stype.xml` (Done)
-* [[Quotes|mst_shiptext]] `mst_shiptext.xml` (Done)
+Matching with KC3 is done to make use of their existing multilanguage translations. Some differences have to be mitigated.
+
+* (Done) [[Ships|mst_ship]] `mst_ship.xml`
+* (Done) [[Equipment|mst_slotitem]] `mst_slotitem.xml` 
+* (Done) [[Enemy Ship Types|mst_stype]] `mst_stype.xml`
+* (Done) [[Quotes|mst_shiptext]] `mst_shiptext.xml`
 * [[Quests|mst_quest]] `mst_quest.xml`
+
+## Translate
+
+* [[Map Names|mst_maparea]] `mst_maparea.xml`
+  * [[Map Stages|mst_mapinfo]] `mst_mapinfo.xml`
+* [[Expeditions|mst_mission2]] `mst_mission2.xml`
+* [[Store Items|mst_payitem]] `mst_payitem.xml`
+  * [[Store Item Descriptions|mst_payitemtext]] `mst_payitemtext.xml`
+* [[Ship Classes|mst_ship_class]] `mst_ship_class.xml`
+* [[Equipment Descriptions|mst_slotitemtext]] `mst_slotitemtext.xml`
+* [[Consumable Items|mst_useitem]] `mst_useitem.xml`
+* [[Consumable Item Descriptions|mst_useitemtext]] `mst_useitemtext.xml`
+* [[Map Enemies|mst_mapenemy]] `mst_mapenemy/` (folder)
+* [[Equipment Types|mst_slotitem_equiptype]] `mst_slotitem_equiptype.xml`
