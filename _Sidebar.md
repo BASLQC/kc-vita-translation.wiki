@@ -7,6 +7,7 @@ Kancolle Vita Translation
 
 * [[Home]]
 * [[To Do]]
+* [[Repositories]]
 * [[Compilation Process]]
   * [[KC3 Autogenerator]]
 * [[Non Translation XMLs]] - No translation necessary for these, just stats.
