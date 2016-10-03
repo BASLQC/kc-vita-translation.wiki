@@ -2,6 +2,9 @@ Most quests in `mst_quest.xml` can be matched to the original flash game with KC
 
 You can see how well our script matched them here: https://github.com/BASLQC/kc-vita-translation/blob/master/quest-list.txt
 
+* `mst_quest.xml`: Quest information. This differs from normal Kantai Collection by a small but significant amount due to the lack of daily operations, so you willneed to scrape from the wiki. Category number in XML corresponds A-G to 1-7.
+  * `dict['mst_quest_data']['mst_quest'][0]` - Disregard the index, just match `Id` to `quests.json` and get the corresponding data from there. (`Name` -> `"name"`, `Details` -> `"desc"`)
+
 ## mst_quest.xml manual translation
 
 Because not all Kancolle Vita quests correspond to the original game, some quests have to be translated anew. 
