@@ -1,2 +1,2 @@
-* `mst_slotitem.xml` (Done): `items.json` - The equipment items in question. 
-  * `dict['mst_slotitem_data']['mst_slotitem'][0]` - Just ignore the index, use `items.json` which has the JP name as primary key value.
+* `mst_stype.xml` (Done, Works): `stype.json` - Enemy ship types. Use `stype.json`, use sequence for Id (first quote is set to id 0).
+  * `dict['mst_stype_data']['mst_stype'][0]` - Corresponds to ID 1. stype.json has an empty string in 0, so the equivalent is `stype[1]`, `index + 1`.
