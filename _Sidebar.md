@@ -1,8 +1,11 @@
 [[http://imgur.com/yjcLJum.png|alt="BA Logo"|height=200px|width=200px]]
 
+[**Bibliotheca Anonoma**](https://github.com/bibanon/bibanon/wiki) [Software Liquidation Commission](https://github.com/baslqc/)
+
 Kancolle Vita Translation
 =========================
 
+* [[Home]]
 * [[To Do]]
 * [[Compilation Process]]
   * [[KC3 Autogenerator]]
