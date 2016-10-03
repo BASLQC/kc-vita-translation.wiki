@@ -1,6 +1,6 @@
 ## XMLs
 
-The XMLs should be distributed 
+The XMLs should be distributed straight off the repository, in ZIP files. The user would just unzip them into the dump in the right place.
 
 ## XDelta
 
