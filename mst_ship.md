@@ -1,7 +1,11 @@
 `mst_ship.xml` (Done, Works): `ships.json`
 
-Defines the ship names.  For the most part, since kai and zwei and whatever crap may need to be handled with regex replace `改二`. Yomi doesn't need to be changed: it in fact can help basic Japanese readers.
+Defines the ship names. Yomi doesn't need to be changed: it in fact can help basic Japanese readers.
 
 Three new enemy ships are unique to Kancolle Vita and had to be translated anew: Armored Carrier Demon, Armored Carrier Princess, Canal Princess.
 
 See here for an implementation of a KC3 translation matcher: https://github.com/BASLQC/kc-vita-translation/blob/master/translate.py#L15
+
+First, kai, A, B, and zwei and whatever crap need to be filtered out with regex replace `改二`. 
+
+Next, the way I did it was to use the ship name as key and the translation as value. This way, I can simply input the ship's name, after seperating the XML name by space (causes two exceptions: Graf Zeppelin and Prinz Eugen, which are handled manually due to their spaced names)
