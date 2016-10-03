@@ -1,5 +1,7 @@
 Most quests in `mst_quest.xml` can be matched to the original flash game with KC3, however there are slight differences due to the lack of weekly quests, and discrepancies in IDs.
 
+You can see how well our script matched them here: https://github.com/BASLQC/kc-vita-translation/blob/master/quest-list.txt
+
 ## mst_quest.xml manual translation
 
 Because not all Kancolle Vita quests correspond to the original game, some quests have to be translated anew. 
