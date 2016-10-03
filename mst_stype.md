@@ -1,0 +1,2 @@
+* `mst_slotitem.xml` (Done): `items.json` - The equipment items in question. 
+  * `dict['mst_slotitem_data']['mst_slotitem'][0]` - Just ignore the index, use `items.json` which has the JP name as primary key value.
