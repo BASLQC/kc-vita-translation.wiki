@@ -11,6 +11,6 @@ The big exception is Iowa, which needs to be manually added in: probably because
 
 ### Manual Linking
 
-147 Verniy <- 35 (sinfo only)
-357 Iowa Kai <- 440
-463 Iowa <- 440
+* 147 Verniy <- 35 (sinfo only)  
+* 357 Iowa Kai <- 440  
+* 463 Iowa <- 440  
