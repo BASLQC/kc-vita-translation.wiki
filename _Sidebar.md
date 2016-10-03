@@ -35,3 +35,10 @@ Matching with KC3 is done to make use of their existing multilanguage translatio
 * [[Consumable Item Descriptions|mst_useitemtext]] `mst_useitemtext.xml`
 * [[Map Enemies|mst_mapenemy]] `mst_mapenemy/` (folder)
 * [[Equipment Types|mst_slotitem_equiptype]] `mst_slotitem_equiptype.xml`
+
+## Non-essential Translations
+
+* [[BGM Names (Jukebox)|mst_bgm_jukebox]] `mst_bgm_jukebox.xml`
+* [[BGM Names|mst_bgm]] `mst_bgm.xml`
+* [[Furniture|mst_furniture]] `mst_furniture.xml`
+* [[Furniture Descriptions|mst_furnituretext]] `mst_furnituretext.xml`
