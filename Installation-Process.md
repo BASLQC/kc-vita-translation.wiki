@@ -1,8 +1,8 @@
 To install .xml or .asset files, you need to transfer the translation file to the vita and then use molecular shell to put it under the right folder.
 
 Steps:
-1. Install QCMA.
 
+1. Install QCMA.
 2. Set up the folder where you can transfer videos.
 3. Copy/paste the file you want to transfer into the Vita into the videos folder you've set up.
 4. Rename the file's extension into .mp4.
