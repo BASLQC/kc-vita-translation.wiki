@@ -11,6 +11,7 @@ Kancolle Vita Translation
 * [[Compilation Process]]
   * [[JSON Structure]]
   * [[KC3 Autogenerator]]
+* [[Installation Process]] - How to get the translation files on your Vita and in the Kancolle game.
 * [[Non Translation XMLs]] - No translation necessary for these, just stats.
 * [[Graphical Assets]] - Images, UI, etc.
 
