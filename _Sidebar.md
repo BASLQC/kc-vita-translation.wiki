@@ -12,6 +12,7 @@ Kancolle Vita Translation
   * [[JSON Structure]]
   * [[KC3 Autogenerator]]
 * [[Non Translation XMLs]] - No translation necessary for these, just stats.
+* [[Graphical Assets]] - Images, UI, etc.
 
 ## Match with KC3
 
