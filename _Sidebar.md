@@ -15,6 +15,13 @@ Kancolle Vita Translation
 * [[Non Translation XMLs]] - No translation necessary for these, just stats.
 * [[Graphical Assets]] - Images, UI, etc.
 
+## How To Translate
+
+You will need commit access to our repository to contribute directly. But if you don't, you can [fork our repository](https://help.github.com/articles/fork-a-repo/), then [submit a pull request.](https://help.github.com/articles/about-pull-requests/)
+
+* [Adding Files](https://help.github.com/articles/adding-a-file-to-a-repository/)
+* [Editing Files](https://help.github.com/articles/editing-files-in-your-repository/)
+
 ## Match with KC3
 
 Matching with KC3 is done to make use of their existing multilanguage translations. Some differences have to be mitigated.
