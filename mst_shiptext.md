@@ -4,6 +4,10 @@ Restrictions
 
 @emilia from the Discord has discovered that the ship gallery enforces a maximum of 8 line descriptions. Also, you will need to add newlines to the descriptions on your own, otherwise the gallery will cut in between words.
 
+Since the font is variable-length (thankfully), it will be hard to judge where to put newlines without manual intervention. 
+
+On the flip side, only Indonesian, Korean, Traditional/Simplified Chinese, and Thai have KC3 quotes translations anyway. Out of these, only Indonesian and Thai need newlines, as Chinese and Korean are fixed-width.
+
 ![](https://cdn.discordapp.com/attachments/230792264593440778/232244479627624459/2016-10-02-165517.jpg)
 
 KC3 Autogenerator
