@@ -1,3 +1,14 @@
+Restrictions
+
+![](https://cdn.discordapp.com/attachments/230792264593440778/232244463055929344/2016-10-02-142345.jpg)
+
+@emilia from the Discord has discovered that the ship gallery enforces a maximum of 8 line descriptions. Also, you will need to add newlines to the descriptions on your own, otherwise the gallery will cut in between words.
+
+![](https://cdn.discordapp.com/attachments/230792264593440778/232244479627624459/2016-10-02-165517.jpg)
+
+KC3 Autogenerator
+=========
+
 `mst_shiptext.xml` has been fully translated. This was done by matching each ship's quote to the ship name. For the most part, in Kancolle Vita the Kai editions say the exact same thing, but there are some exceptions that we have accounted for below:
 
 * `mst_shiptext.xml` (Done) - Ship description and get message. The items are sorted by ship ID. `Quotes.json` has message ID `1` as get message and `25` as ship info.
@@ -13,4 +24,4 @@ The big exception is Iowa, which needs to be manually added in: probably because
 
 * 147 Verniy <- 35 (sinfo only)  
 * 357 Iowa Kai <- 440  
-* 463 Iowa <- 440  
+* 463 Iowa <- 440
