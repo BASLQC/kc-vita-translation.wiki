@@ -16,4 +16,9 @@ Map Areas and stages are numbered internally by the XML files. Thus, we will use
 12. MI海域 (MI Sea)
 13. AL海域 (AL Sea)
 14. FS海域 (FS Sea)
-15. 
+15. 深海後方海域 (Deep Sea Rear Ocean)
+16. 深海運河海域 (Deep Sea Canal)
+17. 深海中枢海域 (Deep Sea Central Ocean)
+18. 予備マップ１ (Reserve Map 1)
+19. 予備マップ２ (Reserve Map 2)
+20. 予備マップ３ (Reserve Map 3)
