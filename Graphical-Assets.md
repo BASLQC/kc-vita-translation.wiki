@@ -1,3 +1,5 @@
+half the shared assets files were empty/contained nothing to translate
+
 sharedassets19. assets
 --------------------
 
