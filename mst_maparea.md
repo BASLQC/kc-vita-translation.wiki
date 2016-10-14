@@ -39,7 +39,7 @@ Map Areas and stages are numbered internally by the game developers in `mst_mapa
 19. 予備マップ２ (Reserve Map 2)
 20. 予備マップ３ (Reserve Map 3)
 
-#lyzzz Translations (Consistant with Wiki)
+###lyzzz Translations (Consistant with Wiki)
 
 1. 鎮守府海域 - Naval Base Area
 2. 南西諸島海域 - Southwestern Islands
