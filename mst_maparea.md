@@ -40,6 +40,7 @@ Map Areas and stages are numbered internally by the game developers in `mst_mapa
 20. 予備マップ３ (Reserve Map 3)
 
 ###lyzzz Translations (Consistant with Wiki)
+Refer to http://kancolle.wikia.com/wiki/Sortie
 
 1. 鎮守府海域 - Naval Base Area
 2. 南西諸島海域 - Southwestern Islands
