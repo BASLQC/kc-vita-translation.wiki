@@ -11,8 +11,9 @@ Torpedo|魚雷|
  |副砲| 
 
 ##General
-**~ -class**|**～型**|**As a name of a ship class**
+**English**|**Japanese**|**Remarks**
 :-----:|:-----:|:-----:
+~ -class|～型|As a name of a ship class
 Admiral|提督| 
 Admiral's Room(second line)Flagship|旗艦提督室|When appeared as a button or other objects. "Flagship" should use smaller fonts.
 Admiral's Room, Flagship|旗艦提督室|When appeared in an article
@@ -61,8 +62,9 @@ Training Cruiser|練習巡洋艦|
 Type IXC U-boat|UボートIXC型|Do not add another "-class" at the end.
 
 ##Historical Terminology
-**Combined Fleet**|**連合艦隊**|**For the historical fleet.**
+**English**|**Japanese**|**Remarks**
 :-----:|:-----:|:-----:
+Combined Fleet|連合艦隊|For the historical fleet.
 Commander|司令; 司令官|Actually 司令 is different from 司令官, but KC mixed them up.
 Mobile Fleet|機動部隊| 
 Out-range (Tactics)|アウトレンジ(戦法)| 
@@ -74,8 +76,9 @@ Xth Fleet|第X艦隊|Not to be confused with "Division"
 Xth Torpedo Division|第X水雷戦隊|Caution: for consistency, despite its popularity, the term "Torpedo Squadron" is not recommended. 
 
 ##Map Elements/Enemy Fleet
-**~ of/in/from the deep sea**|**深海～**|**Free to use other words in place of in/of/from - just make sure it makes sense & don't leave "deep sea" alone.**
+**English**|**Japanese**|**Remarks**
 :-----:|:-----:|:-----:
+~ of/in/from the deep sea|深海～|Free to use other words in place of in/of/from - just make sure it makes sense & don't leave "deep sea" alone.
 Advance|進撃| 
 Enter Night Battle|夜戦突入|Need proofreading
 Give Up Pursuit|追撃せず|Need proofreading
@@ -86,8 +89,9 @@ Retreat|撤退|
 Task Force|任務部隊| 
 
 ##Resources/Items
-**Ammo**|**弾薬**| 
+**English**|**Japanese**|**Remarks**
 :-----:|:-----:|:-----:
+Ammo|弾薬| 
 Bauxite|ボーキサイト| 
 Canned Mackerel|秋刀魚の缶詰| 
 Combat Ration|戦闘糧食| 
