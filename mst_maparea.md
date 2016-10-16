@@ -16,7 +16,7 @@ Thus, to promote accessibility, to avoid confusion from translation updates, and
 World Numbering Scheme
 ======================
 
-Map Areas and stages are numbered internally by the game developers in `mst_maparea.xml`. However, these were not made public and are not visible in game. We introduce this numbering scheme anew to the community, and will reference it this way in quests.
+Map Areas and stages are numbered internally by the game developers in `mst_maparea.xml`. However, these were not made public and are not visible in game. We introduce this numbering scheme anew to the community, and will reference it this way in quests. The world names are also reflected in https://github.com/BASLQC/kc-vita-translation/wiki/Glossary#locations
 
 1. 鎮守府海域 (Naval District Sea)
 2. 南西諸島海域 (Southwest Islands)
@@ -38,28 +38,6 @@ Map Areas and stages are numbered internally by the game developers in `mst_mapa
 18. 予備マップ１ (Reserve Map 1)
 19. 予備マップ２ (Reserve Map 2)
 20. 予備マップ３ (Reserve Map 3)
-
-###lyzzz Translations (Consistant with Wiki)
-Refer to http://kancolle.wikia.com/wiki/Sortie
-
-1. 鎮守府海域 - Naval Base Area
-2. 南西諸島海域 - Southwestern Islands
-3. 北方海域 - Northern Area
-4. 西方海域 - Western Area
-5. 南方海域 - Southern Area
-6. 中部海域 - Central Area
-7. 南方泊地海域 - Southern Harbor
-8. 北方泊地海域 - Northern Harbor
-9. 南方連絡海域 - Southern Connecting Area
-10. 西南海域 - Southwestern Area
-11. 中部西海域 - Central Area
-12. MI海域 - Midway Islands
-13. AL海域 - Aleutian Islands
-14. FS海域 - Fiji & Samoa Islands
-15. 深海後方海域 - Deep Sea Rear Area
-16. 深海運河海域 - Deep Sea Area
-17. 深海中枢海域 - Deep Sea Central Area
-
 
 
 
