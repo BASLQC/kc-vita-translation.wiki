@@ -1,3 +1,12 @@
+Table of Contents
+=================
+  * [Equipment](#equipment)
+  * [General](#general)
+  * [Historical Terminology](#historicalterminology)
+  * [Locations](#locations)
+  * [Map Elements/Enemy Fleet](#map-elementsenemy-fleet)
+  * [Resources/Items](#resourcesitems)
+
 ##Equipment
 **English**|**Japanese**|**Remarks**
 :-----:|:-----:|:-----:
@@ -73,7 +82,31 @@ Xth Carrier Fleet|第X航空艦隊|Not to be confused with "Carrier Division"
 Xth Destroyer Division|第X駆逐隊| 
 Xth Division|第X戦隊|Not to be confused with "Fleet"
 Xth Fleet|第X艦隊|Not to be confused with "Division"
-Xth Torpedo Division|第X水雷戦隊|Caution: for consistency, despite its popularity, the term "Torpedo Squadron" is not recommended. 
+Xth Torpedo Division|第X水雷戦隊|Caution: for consistency, despite its popularity, the term "Torpedo Squadron" is not recommended.
+
+##Locations
+**English**|**Japanese**|**Remarks**
+:-----:|:-----:|:-----:
+Naval District Sea|鎮守府海域
+Southwest Islands|南西諸島海域
+Northern Sea|北方海域
+Western Sea|西方海域
+Southern Sea|南方海域
+Central Sea|中部海域
+South Anchorage Sea|南方泊地海域
+North Anchorage Sea|北方泊地海域
+South Connecting Sea|南方連絡海域
+Southwest Sea|西南海域
+Central Western Sea|中部西海域
+MI Islands|MI海域|Midway Islands
+AL Islands|AL海域|Aleutian Islands
+FS Straits|FS海域|Fiji & Samoa Islands
+Rear Area in the Deep Sea|深海後方海域
+Canal Area in the Deep Sea|深海運河海域
+Central Area in the Deep Sea|深海中枢海域
+Reserve Map 1|予備マップ１
+Reserve Map 2|予備マップ２
+Reserve Map 3|予備マップ３
 
 ##Map Elements/Enemy Fleet
 **English**|**Japanese**|**Remarks**
