@@ -31,7 +31,7 @@ Map Areas and stages are numbered internally by the game developers in `mst_mapa
 11. 中部西海域 (Central Western Sea)
 12. MI海域 (MI Islands)
 13. AL海域 (AL Islands)
-14. FS海域 (FS Strait)
+14. FS海域 (FS Islands)
 15. 深海後方海域 (Rear Area in the Deep Sea)
 16. 深海運河海域 (Canal Area in the Deep Sea)
 17. 深海中枢海域 (Central Area in the Deep Sea)
