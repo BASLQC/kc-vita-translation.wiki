@@ -126,32 +126,34 @@ Task Force|任務部隊|
 :-----:|:-----:|:-----:
 Ammo|弾薬| 
 Bauxite|ボーキサイト| 
-Canned Mackerel|秋刀魚の缶詰| 
+Canned Mackerel|秋刀魚の缶詰|*
 Combat Ration|戦闘糧食| 
-Development Material|開発資材| 
+Development Material|開発資材|* 
 Dock Key|ドック開放キー| 
-Emergency Repair Goddess|応急修理女神| 
-Emergency Repair Personnel|応急修理要員| 
-First Class Medal|甲種勲章| 
+Emergency Repair Goddess|応急修理女神|*
+Emergency Repair Personnel|応急修理要員|* 
+First Class Medal|甲種勲章|*
 Fuel|燃料| 
 Furniture Coin|家具コイン| 
-Furniture Fairy|特注家具職人| 
-Headquarters Personnel|司令部要員| 
+Furniture Fairy|特注家具職人|*
+Headquarters Personnel|司令部要員|*
 Hishimochi|菱餅| 
-Homeport Expansion|母港拡張| 
-Improvement Material|改修資材| 
-Instant Construction|高速建造材| 
-Instant Repair|高速修復材| 
+Homeport Expansion|母港拡張|*
+Improvement Material|改修資材|* 
+Instant Construction|高速建造材|* 
+Instant Repair|高速修復材|*
 Mackerel|秋刀魚| 
-Marriage Ring and Papers|書類一式＆指輪| 
+Marriage Ring and Papers|書類一式＆指輪|*
 Medal|勲章| 
-Morale Food "Irako"|給糧艦「伊良湖」| 
-Morale Food "Mamiya"|給糧艦「間宮」| 
+Morale Food "Irako"|給糧艦「伊良湖」|*
+Morale Food "Mamiya"|給糧艦「間宮」|*
 Present Box|プレゼント箱| 
-Prototype Flight Deck Catapult|試製甲板カタパルト| 
-Reinforcement Expansion|補強増設| 
-Remodel Blueprint|改装設計図| 
-Skilled Crew Member|熟練搭乗員| 
+Prototype Flight Deck Catapult|試製甲板カタパルト|*
+Reinforcement Expansion|補強増設|*
+Remodel Blueprint|改装設計図|*
+Skilled Crew Member|熟練搭乗員|* 
 Steel|鋼材| 
-Underway Replenishment|洋上補給| 
-Valentine Chocolate|艦娘からのチョコ| 
+Underway Replenishment|洋上補給|* 
+Valentine Chocolate|艦娘からのチョコ|*Kanmusu Choco
+
+*Represents requires naming to resolve the 14 character limit
