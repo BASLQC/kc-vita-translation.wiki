@@ -102,7 +102,7 @@ Southwest Sea|西南海域
 Central Western Sea|中部西海域
 MI Islands|MI海域|Midway Islands
 AL Islands|AL海域|Aleutian Islands
-FS Straits|FS海域|Fiji & Samoa Islands
+FS Islands|FS海域|Fiji & Samoa Islands
 Rear Area in the Deep Sea|深海後方海域
 Canal Area in the Deep Sea|深海運河海域
 Central Area in the Deep Sea|深海中枢海域
