@@ -85,6 +85,8 @@ Xth Fleet|第X艦隊|Not to be confused with "Division"
 Xth Torpedo Division|第X水雷戦隊|Caution: for consistency, despite its popularity, the term "Torpedo Squadron" is not recommended.
 
 ##Locations
+Refer to https://github.com/BASLQC/kc-vita-translation/wiki/mst_maparea
+
 **English**|**Japanese**|**Remarks**
 :-----:|:-----:|:-----:
 Naval District Sea|鎮守府海域
